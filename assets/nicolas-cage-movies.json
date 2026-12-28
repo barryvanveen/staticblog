@@ -390,16 +390,6 @@
     "rating": 7.3
   },
   {
-    "name": "Dead by Daylight",
-    "year": 2016,
-    "imdb": "https://www.imdb.com/title/tt7079558/",
-    "seen": false,
-    "favorite": false,
-    "uncredited": false,
-    "voice": true,
-    "rating": 7.2
-  },
-  {
     "name": "Dog Eat Dog",
     "year": 2016,
     "imdb": "https://www.imdb.com/title/tt4054654/",
@@ -463,7 +453,7 @@
     "name": "Outcast",
     "year": 2014,
     "imdb": "https://www.imdb.com/title/tt1552224/",
-    "seen": false,
+    "seen": true,
     "favorite": false,
     "uncredited": false,
     "voice": false,
@@ -613,7 +603,7 @@
     "name": "G-Force",
     "year": 2009,
     "imdb": "https://www.imdb.com/title/tt0436339/",
-    "seen": false,
+    "seen": true,
     "favorite": false,
     "uncredited": false,
     "voice": true,
