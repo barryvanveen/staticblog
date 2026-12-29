@@ -22,3 +22,9 @@ Personal blog. Hugo static site, styled with Tailwind CSS 4, hosted on Cloudflar
 - Work on a branch and open a PR. Merging to `main` deploys to production.
 - Cloudflare Pages builds with `build.sh`, for both production and branch previews.
 - `.github/workflows/weekly_deploy.yml` runs the music script every Friday and opens an auto-merging PR. It reads its Node version from `.nvmrc`.
+
+## Upgrading Hugo
+
+- Use the same Hugo version locally and on Cloudflare Pages. Read the release notes and upgrade on a separate branch.
+- Build with the new version and fix all deprecation warnings.
+- Update the version in `readme.md` and in the `HUGO_VERSION` variable on Cloudflare: first for Preview, then for Production just before merging.

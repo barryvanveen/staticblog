@@ -4,8 +4,8 @@ Source code for blog at [barryvanveen.nl](https://barryvanveen.nl). Static site 
 
 # Requirements
 
-* [Hugo](https://gohugo.io/installation/).
-* [NodeJS](https://nodejs.org/en) 26.
+* [Hugo](https://gohugo.io/installation/) `0.173.2`.
+* [NodeJS](https://nodejs.org/en) `26`.
 
 ## Getting started
 
