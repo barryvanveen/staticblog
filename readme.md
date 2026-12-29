@@ -5,7 +5,7 @@ Source code for blog at [barryvanveen.nl](https://barryvanveen.nl). Static site 
 # Requirements
 
 * [Hugo](https://gohugo.io/installation/).
-* [NodeJS](https://nodejs.org/en) >= v18.
+* [NodeJS](https://nodejs.org/en) 26.
 
 ## Getting started
 
