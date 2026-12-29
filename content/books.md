@@ -1,7 +1,7 @@
 ---
 title: Books that I have read
 layout: "books"
-lastmod: 2026-10-25T16:49:51+01:00
+lastmod: 2026-12-29T09:26:59+01:00
 summary: "A list of all the books I've read since 2015."
 url: "/about/books"
 ---
@@ -9,12 +9,13 @@ Below is a list of books that I've read. Just because I like to keep lists and I
 
 ## Currently reading:
 <!-- start currently reading -->
-* [Ecologisch groenbeheer in de praktijk](https://ipcgroen.nl/ecologisch-groenbeheer-in-de-praktijk) by K. Boer and C.M.G.J. 
-Schils.
+* [Bugwatching: The Art, Joy, and Importance of Observing Insects](https://www.goodreads.com/book/show/219207975-bugwatching) by Eric R. Eaton.
 * [Lord of Chaos](https://www.goodreads.com/book/show/35231.Lord_of_Chaos) by Robert Jordan.
 <!-- end currently reading -->
 
 ## 2026
+* [Ecologisch groenbeheer in de praktijk](https://ipcgroen.nl/ecologisch-groenbeheer-in-de-praktijk) by K. Boer and C.M.G.J. 
+Schils (unfinished).
 * [Piranesi](https://www.goodreads.com/book/show/50202953-piranesi) by Susanna Clarke. 🔥
 * [De hemel is altijd paars](https://www.goodreads.com/book/show/54373828-de-hemel-is-altijd-paars) by Sholeh Rezazadeh.
 * [When the Body Says No](https://www.goodreads.com/book/show/450534.When_the_Body_Says_No) by Gabor Maté.`
