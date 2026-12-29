@@ -7,7 +7,7 @@
 <meta property="og:site_name" content="Barry van Veen" />
 <meta name="locale" content="en_EN" />
 <meta property="og:locale" content="en_EN" />
-<title>{{ block "title" . }}{{ with .Params.Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
+<title>{{ block "title" . }}{{ with .Title }}{{ . }} | {{ end }}{{ .Site.Title }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
 
 {{- template "_internal/opengraph.html" . -}}

@@ -1,5 +1,5 @@
 baseURL = 'https://barryvanveen.nl/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'A blog about web development - Barry van Veen'
 description = 'The personal blog of Barry van Veen with articles on web development.'
 disableKinds = ['taxonomy', 'term']
@@ -31,8 +31,11 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
     unsafe = true
 [imaging]
-    quality = 90
     resampleFilter = 'Lanczos'
+    [imaging.jpeg]
+        quality = 90
+    [imaging.webp]
+        quality = 90
 [outputs]
     home = ['html']
     section = ['html', 'rss']
@@ -61,3 +64,5 @@ enableRobotsTXT = true
     [caches.getresource]
         dir = ':cacheDir/:project'
         maxAge = '24h'
+[security.node.permissions]
+    allowAddons = ['postcss']

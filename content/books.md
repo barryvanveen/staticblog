@@ -18,7 +18,7 @@ Below is a list of books that I've read. Just because I like to keep lists and I
 Schils (unfinished).
 * [Piranesi](https://www.goodreads.com/book/show/50202953-piranesi) by Susanna Clarke. 🔥
 * [De hemel is altijd paars](https://www.goodreads.com/book/show/54373828-de-hemel-is-altijd-paars) by Sholeh Rezazadeh.
-* [When the Body Says No](https://www.goodreads.com/book/show/450534.When_the_Body_Says_No) by Gabor Maté.`
+* [When the Body Says No](https://www.goodreads.com/book/show/450534.When_the_Body_Says_No) by Gabor Maté.
 * [Cloud Atlas](https://www.goodreads.com/book/show/49628.Cloud_Atlas) by David Mitchell. 🔥
 * [Days at the Morisaki Bookshop](https://www.goodreads.com/book/show/62047992-days-at-the-morisaki-bookshop) by Satoshi Yagisawa.
 * [The Fires of Heaven](https://www.goodreads.com/book/show/13895.The_Fires_of_Heaven) by Robert Jordan.
