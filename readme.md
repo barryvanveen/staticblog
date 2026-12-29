@@ -23,5 +23,5 @@ Source code for blog at [barryvanveen.nl](https://barryvanveen.nl). Static site 
 ### Production
 
 Make sure the following environment secrets are available:
-* `HUGO_LASTFM_USERNAME`
-* `HUGO_LASTFM_API_KEY`
+* `LASTFM_USERNAME`
+* `LASTFM_API_KEY`
