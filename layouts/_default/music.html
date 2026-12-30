@@ -15,18 +15,18 @@
                     {{ .Content }}
                 </div>
 
-                <span class="divider"></span>
-
                 {{ $dataFile := resources.Get "music-data.json" }}
                 {{ if $dataFile }}
                     {{ $data := $dataFile.Content | transform.Unmarshal }}
-                    <ul class="list-none pl-0 my-6 flex flex-col">
-                        {{ range $album := $data.topalbums.album }}
+                    <h2>Top {{ len $data.albums }} albums of the last month</h2>
+                    <ol class="list-none pl-0 my-6 flex flex-col">
+                        {{ range $album := $data.albums }}
                             <li class="mb-3">
-                                {{ $image := index (index $album.image 1) "#text" }}
-                                {{ if $image }}
-                                    <img src="{{ $image }}" class="w-16 h-16 float-left mr-3"
-                                         alt="Cover image for {{ $album.name }} by {{ $album.artist.name }}">
+                                {{ $cover := false }}
+                                {{ with $album.cover }}{{ $cover = resources.Get . }}{{ end }}
+                                {{ if $cover }}
+                                    <img src="{{ ($cover.Fill "128x128 Center").RelPermalink }}" class="w-16 h-16 float-left mr-3"
+                                         alt="Cover image for {{ $album.name }} by {{ $album.artist }}">
                                 {{ else }}
                                     <div class="w-16 h-16 float-left mr-3 shadow-md">
                                         <div class="w-full h-full overflow-hidden text-center bg-turmeric table">
@@ -34,11 +34,18 @@
                                         </div>
                                     </div>
                                 {{ end }}
-                                <span class="font-bold">{{ $album.artist.name }}</span><br>
+                                <span class="font-bold">{{ $album.artist }}</span><br>
                                 {{ $album.name }}
                             </li>
                         {{ end }}
-                    </ul>
+                    </ol>
+
+                    <h2>Top {{ len $data.artists }} artists of the last 6 months</h2>
+                    <ol class="my-6">
+                        {{ range $data.artists }}
+                            <li class="font-bold">{{ .name }}</li>
+                        {{ end }}
+                    </ol>
 
                     <span class="divider"></span>
 
