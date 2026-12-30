@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:22:48.428Z",
+  "generatedAt": "2026-12-30T13:06:15.251Z",
   "albums": [
     {
       "artist": "Sweeping Promises",
@@ -30,6 +30,20 @@
       "name": "Fantasia",
       "playcount": 22,
       "cover": "album-covers/c511ebca-45dd-45a1-8b3b-77aca8641309-45332997862.jpg"
+    }
+  ],
+  "artists": [
+    {
+      "name": "Daði Freyr",
+      "playcount": 126
+    },
+    {
+      "name": "death's dynamic shroud",
+      "playcount": 119
+    },
+    {
+      "name": "The Notwist",
+      "playcount": 103
     }
   ]
 }

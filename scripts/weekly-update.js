@@ -5,11 +5,11 @@ const path = require('path');
 
 /**
  * Weekly update script
- * - Fetches my listens of the last 30 days from the ListenBrainz API
- * - Stores the most played albums in assets/music-data.json
+ * - Fetches my recent listens from the ListenBrainz API
+ * - Stores the most played albums (last 30 days) and artists (last 6 months) in assets/music-data.json
  * - Stores the album covers in assets/album-covers
  *
- * The albums are counted here instead of using the ListenBrainz statistics,
+ * The albums and artists are counted here instead of using the ListenBrainz statistics,
  * because those are not always available. No API key is needed.
  *
  * Environment variables required (locally these are read from .env):
@@ -22,8 +22,10 @@ if (fs.existsSync(ENV_FILE)) {
 }
 
 const USERNAME = process.env.LISTENBRAINZ_USERNAME;
-const DAYS = 30;
+const ALBUM_DAYS = 30;
 const ALBUM_COUNT = 5;
+const ARTIST_DAYS = 182;
+const ARTIST_COUNT = 3;
 
 const PAGE_SIZE = 1000;
 const MAX_PAGES = 20;
@@ -57,11 +59,14 @@ async function fetchWithRetry(url) {
   }
 }
 
-async function fetchListens() {
-  const now = Math.floor(Date.now() / 1000);
-  const oldest = now - DAYS * 24 * 60 * 60;
+function daysAgo(days) {
+  return Math.floor(Date.now() / 1000) - days * 24 * 60 * 60;
+}
+
+async function fetchListens(days) {
+  const oldest = daysAgo(days);
   const listens = [];
-  let maxTs = now;
+  let maxTs = daysAgo(0);
 
   for (let page = 0; page < MAX_PAGES; page++) {
     const url = `https://api.listenbrainz.org/1/user/${encodeURIComponent(USERNAME)}/listens?count=${PAGE_SIZE}&max_ts=${maxTs}`;
@@ -77,7 +82,7 @@ async function fetchListens() {
     maxTs = batch.at(-1).listened_at;
   }
 
-  throw new Error(`More than ${MAX_PAGES * PAGE_SIZE} listens in ${DAYS} days, this can't be right`);
+  throw new Error(`More than ${MAX_PAGES * PAGE_SIZE} listens in ${days} days, this can't be right`);
 }
 
 function mostCommon(values) {
@@ -123,6 +128,18 @@ function getTopAlbums(listens) {
     }));
 }
 
+function getTopArtists(listens) {
+  const artists = Map.groupBy(
+    listens.map((listen) => listen.track_metadata.artist_name).filter(Boolean),
+    (name) => name.toLowerCase()
+  );
+
+  return [...artists.values()]
+    .sort((a, b) => b.length - a.length)
+    .slice(0, ARTIST_COUNT)
+    .map((names) => ({ name: mostCommon(names), playcount: names.length }));
+}
+
 // A missing cover is not a reason to fail, the music page shows a placeholder instead
 async function fetchCover(album) {
   if (!album.coverId) {
@@ -148,12 +165,18 @@ async function updateMusic() {
   }
 
   console.log('Fetching listens from ListenBrainz...');
-  const listens = await fetchListens();
-  const topAlbums = getTopAlbums(listens);
-  console.log(`Found ${listens.length} listens in the last ${DAYS} days`);
+  const listens = await fetchListens(Math.max(ALBUM_DAYS, ARTIST_DAYS));
+  const listensSince = (days) => listens.filter((listen) => listen.listened_at >= daysAgo(days));
+  const topAlbums = getTopAlbums(listensSince(ALBUM_DAYS));
+  const artists = getTopArtists(listensSince(ARTIST_DAYS));
+  console.log(`Found ${listens.length} listens`);
 
   if (topAlbums.length < ALBUM_COUNT) {
     throw new Error(`Found ${topAlbums.length} albums instead of ${ALBUM_COUNT}, keeping the existing data`);
+  }
+
+  if (artists.length < ARTIST_COUNT) {
+    throw new Error(`Found ${artists.length} artists instead of ${ARTIST_COUNT}, keeping the existing data`);
   }
 
   const covers = await Promise.all(topAlbums.map(fetchCover));
@@ -171,9 +194,9 @@ async function updateMusic() {
     return { ...album, cover: `album-covers/${filename}` };
   });
 
-  const data = { generatedAt: new Date().toISOString(), albums };
+  const data = { generatedAt: new Date().toISOString(), albums, artists };
   fs.writeFileSync(DATA_FILE, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
-  console.log(`✓ Saved ${albums.length} albums to ${DATA_FILE}`);
+  console.log(`✓ Saved ${albums.length} albums and ${artists.length} artists to ${DATA_FILE}`);
 }
 
 updateMusic().catch((error) => {

@@ -14,7 +14,7 @@ Personal blog. Hugo static site, styled with Tailwind CSS 4, hosted on Cloudflar
 - Articles are page bundles: `content/articles/<id>-<slug>/index.md`, with images in the same folder. Show images with the `figure` shortcode, declared under `resources` in the front matter.
 - `content/books.md` is a manually maintained list, newest first per year. Update `lastmod` when editing it.
 - The movies on `/about/cage` come from `assets/nicolas-cage-movies.json`, also maintained manually.
-- The albums on `/about/music` come from `assets/music-data.json` and `assets/album-covers`. These are generated, don't edit them by hand. `layouts/_default/music.html` depends on its structure.
+- The albums and artists on `/about/music` come from `assets/music-data.json` and `assets/album-covers`. These are generated, don't edit them by hand. `layouts/_default/music.html` depends on its structure.
 - When a URL changes, add a redirect to `static/_redirects`.
 
 ## Deployment
