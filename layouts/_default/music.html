@@ -19,7 +19,7 @@
                 {{ if $dataFile }}
                     {{ $data := $dataFile.Content | transform.Unmarshal }}
                     <h2>Top {{ len $data.albums }} albums of the last month</h2>
-                    <ul class="list-none pl-0 my-6 flex flex-col">
+                    <ol class="list-none pl-0 my-6 flex flex-col">
                         {{ range $album := $data.albums }}
                             <li class="mb-3">
                                 {{ $cover := false }}
@@ -38,7 +38,7 @@
                                 {{ $album.name }}
                             </li>
                         {{ end }}
-                    </ul>
+                    </ol>
 
                     <h2>Top {{ len $data.artists }} artists of the last 6 months</h2>
                     <ol class="my-6">

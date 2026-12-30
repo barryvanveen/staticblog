@@ -26,6 +26,7 @@ const ALBUM_DAYS = 30;
 const ALBUM_COUNT = 5;
 const ARTIST_DAYS = 182;
 const ARTIST_COUNT = 3;
+const MAX_DAYS_WITHOUT_LISTENS = 7;
 
 const PAGE_SIZE = 1000;
 const MAX_PAGES = 20;
@@ -170,6 +171,11 @@ async function updateMusic() {
   const topAlbums = getTopAlbums(listensSince(ALBUM_DAYS));
   const artists = getTopArtists(listensSince(ARTIST_DAYS));
   console.log(`Found ${listens.length} listens`);
+
+  // Listens go from Spotify to Last.fm to ListenBrainz, this detects when one of those connections is broken
+  if (listensSince(MAX_DAYS_WITHOUT_LISTENS).length === 0) {
+    throw new Error(`No listens in the last ${MAX_DAYS_WITHOUT_LISTENS} days, check if ListenBrainz still receives new listens`);
+  }
 
   if (topAlbums.length < ALBUM_COUNT) {
     throw new Error(`Found ${topAlbums.length} albums instead of ${ALBUM_COUNT}, keeping the existing data`);
