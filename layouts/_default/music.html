@@ -21,12 +21,13 @@
                 {{ if $dataFile }}
                     {{ $data := $dataFile.Content | transform.Unmarshal }}
                     <ul class="list-none pl-0 my-6 flex flex-col">
-                        {{ range $album := $data.topalbums.album }}
+                        {{ range $album := $data.albums }}
                             <li class="mb-3">
-                                {{ $image := index (index $album.image 1) "#text" }}
-                                {{ if $image }}
-                                    <img src="{{ $image }}" class="w-16 h-16 float-left mr-3"
-                                         alt="Cover image for {{ $album.name }} by {{ $album.artist.name }}">
+                                {{ $cover := false }}
+                                {{ with $album.cover }}{{ $cover = resources.Get . }}{{ end }}
+                                {{ if $cover }}
+                                    <img src="{{ ($cover.Fill "128x128").RelPermalink }}" class="w-16 h-16 float-left mr-3"
+                                         alt="Cover image for {{ $album.name }} by {{ $album.artist }}">
                                 {{ else }}
                                     <div class="w-16 h-16 float-left mr-3 shadow-md">
                                         <div class="w-full h-full overflow-hidden text-center bg-turmeric table">
@@ -34,7 +35,7 @@
                                         </div>
                                     </div>
                                 {{ end }}
-                                <span class="font-bold">{{ $album.artist.name }}</span><br>
+                                <span class="font-bold">{{ $album.artist }}</span><br>
                                 {{ $album.name }}
                             </li>
                         {{ end }}

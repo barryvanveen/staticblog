@@ -1,174 +1,35 @@
 {
-  "topalbums": {
-    "album": [
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/death%27s+dynamic+shroud",
-          "name": "death's dynamic shroud",
-          "mbid": "e294d11b-fc47-41a9-b38b-3205c34d17ba"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/d74fb98e9afc3b62b2378055f24d99cb.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/d74fb98e9afc3b62b2378055f24d99cb.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/d74fb98e9afc3b62b2378055f24d99cb.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d74fb98e9afc3b62b2378055f24d99cb.jpg"
-          }
-        ],
-        "mbid": "4fc012fc-627a-4ec9-9890-82473efb781d",
-        "url": "https://www.last.fm/music/death%27s+dynamic+shroud/DarkLIVE+202X",
-        "playcount": "25",
-        "@attr": {
-          "rank": "1"
-        },
-        "name": "DarkLIVE 202X"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Slowwves",
-          "name": "Slowwves",
-          "mbid": "a8900b95-fcfa-42fb-943c-dee298c7e1a2"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/9dceb3a7eb87b38f6633bfb0bc398f23.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/9dceb3a7eb87b38f6633bfb0bc398f23.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/9dceb3a7eb87b38f6633bfb0bc398f23.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9dceb3a7eb87b38f6633bfb0bc398f23.jpg"
-          }
-        ],
-        "mbid": "e7613737-4e39-493f-b127-12c18943c806",
-        "url": "https://www.last.fm/music/Slowwves/Perfect+Evasion",
-        "playcount": "22",
-        "@attr": {
-          "rank": "2"
-        },
-        "name": "Perfect Evasion"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Jonny+Greenwood",
-          "name": "Jonny Greenwood",
-          "mbid": "e9fcfbbf-1743-4f73-8744-ada8da7394ea"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/17cbe485f699b693406b2da99d0c4223.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/17cbe485f699b693406b2da99d0c4223.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/17cbe485f699b693406b2da99d0c4223.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/17cbe485f699b693406b2da99d0c4223.jpg"
-          }
-        ],
-        "mbid": "",
-        "url": "https://www.last.fm/music/Jonny+Greenwood/Phantom+Thread+(Original+Motion+Picture+Soundtrack)",
-        "playcount": "19",
-        "@attr": {
-          "rank": "3"
-        },
-        "name": "Phantom Thread (Original Motion Picture Soundtrack)"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/The+Sixteen",
-          "name": "The Sixteen",
-          "mbid": "c3881c54-a782-478b-a242-80cb3fa287b1"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/d36a6195fbf44eabb78a8ebb1ae0d4dc.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/d36a6195fbf44eabb78a8ebb1ae0d4dc.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/d36a6195fbf44eabb78a8ebb1ae0d4dc.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d36a6195fbf44eabb78a8ebb1ae0d4dc.jpg"
-          }
-        ],
-        "mbid": "",
-        "url": "https://www.last.fm/music/The+Sixteen/Renaissance+-+Music+For+Inner+Peace",
-        "playcount": "18",
-        "@attr": {
-          "rank": "4"
-        },
-        "name": "Renaissance - Music For Inner Peace"
-      },
-      {
-        "artist": {
-          "url": "https://www.last.fm/music/Jack+Wyllie",
-          "name": "Jack Wyllie",
-          "mbid": "4b8efcab-499d-42fc-9506-886c8122a301"
-        },
-        "image": [
-          {
-            "size": "small",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/f31625a204320e58f415824413a0696e.jpg"
-          },
-          {
-            "size": "medium",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/f31625a204320e58f415824413a0696e.jpg"
-          },
-          {
-            "size": "large",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/f31625a204320e58f415824413a0696e.jpg"
-          },
-          {
-            "size": "extralarge",
-            "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f31625a204320e58f415824413a0696e.jpg"
-          }
-        ],
-        "mbid": "",
-        "url": "https://www.last.fm/music/Jack+Wyllie/Eternal+Spring",
-        "playcount": "16",
-        "@attr": {
-          "rank": "5"
-        },
-        "name": "Eternal Spring"
-      }
-    ],
-    "@attr": {
-      "user": "Barryvanveen",
-      "totalPages": "59",
-      "page": "1",
-      "total": "292",
-      "perPage": "5"
+  "generatedAt": "2026-12-30T11:22:48.428Z",
+  "albums": [
+    {
+      "artist": "Sweeping Promises",
+      "name": "You Say I Romanticize",
+      "playcount": 37,
+      "cover": "album-covers/b0a03acb-6092-4405-ae48-c208d9c1ea7c-45183295441.jpg"
+    },
+    {
+      "artist": "Oma",
+      "name": "The Alchemix",
+      "playcount": 27,
+      "cover": null
+    },
+    {
+      "artist": "Fontaines D.C.",
+      "name": "Dopamine Chamber",
+      "playcount": 26,
+      "cover": "album-covers/532d9b99-48a8-45af-8552-5f697fe5e8dd-45951664105.jpg"
+    },
+    {
+      "artist": "The Notwist",
+      "name": "News from Planet Zombie",
+      "playcount": 22,
+      "cover": "album-covers/95ea0f9c-f068-4053-9ef8-bb51499c53b5-44589705815.jpg"
+    },
+    {
+      "artist": "Slift",
+      "name": "Fantasia",
+      "playcount": 22,
+      "cover": "album-covers/c511ebca-45dd-45a1-8b3b-77aca8641309-45332997862.jpg"
     }
-  },
-  "generatedAt": "2026-11-27T17:43:41.185Z"
+  ]
 }

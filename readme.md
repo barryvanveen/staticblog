@@ -12,16 +12,7 @@ Source code for blog at [barryvanveen.nl](https://barryvanveen.nl). Static site 
 * Install npm dependencies with `npm ci`.
 * Serve and live-reload with `hugo server`
 
-## Environment secrets
+## Update music
 
-### Local
-
-* Copy `.env.example` to `.env`
-* Run `export $(xargs <.env)`
-* Start hugo with `hugo server (--disableFastRender)`
-
-### Production
-
-Make sure the following environment secrets are available:
-* `LASTFM_USERNAME`
-* `LASTFM_API_KEY`
+* Copy `.env.example` to `.env` and fill in `LISTENBRAINZ_USERNAME`. The GitHub workflow needs a secret with the same name.
+* Run `node scripts/weekly-update.js` to fetch my most played albums from [ListenBrainz](https://listenbrainz.org). This also runs weekly in a GitHub workflow.
