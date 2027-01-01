@@ -1,12 +1,6 @@
 {
-  "generatedAt": "2026-12-30T15:38:52.795Z",
+  "generatedAt": "2027-01-01T16:13:11.751Z",
   "albums": [
-    {
-      "artist": "Sweeping Promises",
-      "name": "You Say I Romanticize",
-      "playcount": 37,
-      "cover": "album-covers/b0a03acb-6092-4405-ae48-c208d9c1ea7c-45183295441.jpg"
-    },
     {
       "artist": "Oma",
       "name": "The Alchemix",
@@ -14,10 +8,16 @@
       "cover": null
     },
     {
-      "artist": "Fontaines D.C.",
-      "name": "Dopamine Chamber",
-      "playcount": 26,
-      "cover": "album-covers/532d9b99-48a8-45af-8552-5f697fe5e8dd-45951664105.jpg"
+      "artist": "Sweeping Promises",
+      "name": "You Say I Romanticize",
+      "playcount": 27,
+      "cover": "album-covers/b0a03acb-6092-4405-ae48-c208d9c1ea7c-45183295441.jpg"
+    },
+    {
+      "artist": "Resavoir",
+      "name": "Themes for Dreams",
+      "playcount": 22,
+      "cover": "album-covers/f39ef435-e7de-4f64-873b-bc9f3216c017-44166332102.jpg"
     },
     {
       "artist": "The Notwist",
@@ -26,20 +26,20 @@
       "cover": "album-covers/95ea0f9c-f068-4053-9ef8-bb51499c53b5-44589705815.jpg"
     },
     {
-      "artist": "Slift",
-      "name": "Fantasia",
-      "playcount": 22,
-      "cover": "album-covers/c511ebca-45dd-45a1-8b3b-77aca8641309-45332997862.jpg"
+      "artist": "Boards of Canada",
+      "name": "Inferno",
+      "playcount": 18,
+      "cover": "album-covers/64bce515-405f-49be-9067-f8402b948e5d-46265186270.jpg"
     }
   ],
   "artists": [
     {
-      "name": "Daði Freyr",
-      "playcount": 126
+      "name": "death's dynamic shroud",
+      "playcount": 128
     },
     {
-      "name": "death's dynamic shroud",
-      "playcount": 119
+      "name": "Daði Freyr",
+      "playcount": 126
     },
     {
       "name": "The Notwist",
